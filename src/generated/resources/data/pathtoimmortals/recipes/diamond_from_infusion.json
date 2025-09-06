@@ -1,0 +1,12 @@
+{
+  "type": "pathtoimmortals:infusion",
+  "ingredients": [
+    {
+      "item": "minecraft:coal_block"
+    }
+  ],
+  "output": {
+    "count": 4,
+    "item": "minecraft:diamond"
+  }
+}
